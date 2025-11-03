@@ -41,9 +41,9 @@ width: drawerWidth,
 </ListItemButton>
 
 
-<ListItemButton>
+<ListItemButton component={Link} to="/products" selected={location.pathname === '/products'}>
 <ListItemIcon><FolderIcon /></ListItemIcon>
-<ListItemText primary="Projects" />
+<ListItemText primary="Products" />
 </ListItemButton>
 </List>
 </Drawer>
